@@ -1,0 +1,60 @@
+{
+  "month": "2027-01",
+  "updatedAt": "2026-12-31",
+  "items": [
+    {
+      "id": "protein-ratio-2025",
+      "category": "영양",
+      "title": "탄수화물 줄이고\n단백질 늘리라고요?",
+      "summary": "2025 한국인 영양소 섭취기준에서 탄수화물은 50~65%로 줄고, 단백질은 10~20%로 상향됐어요. 지방은 15~30%를 유지해요.",
+      "sourceName": "보건복지부 · 2025 한국인 영양소 섭취기준",
+      "sourceUrl": "https://www.mohw.go.kr/board.es?act=view&bid=0027&list_no=1488441&mid=a10503000000",
+      "audience": "all"
+    },
+    {
+      "id": "water-and-sugar",
+      "category": "수분",
+      "title": "갈증 날 때 음료수 대신\n뭘 마실까?",
+      "summary": "첨가당은 하루 에너지의 10% 이내로 줄이는 게 좋아요. 갈증 날 땐 칼로리 없는 물 한 컵부터 마셔 보세요.",
+      "sourceName": "질병관리청 국가건강정보포털",
+      "sourceUrl": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6693",
+      "audience": "all"
+    },
+    {
+      "id": "who-150min",
+      "category": "운동",
+      "title": "일주일에 몇 분 움직여야\n건강할까?",
+      "summary": "성인은 주 150~300분 숨이 조금 차는 중강도 유산소와 주 2회 이상 근력 운동이 권장돼요. 조금이라도 움직이는 게 안 하는 것보다 좋아요.",
+      "sourceName": "WHO 신체활동 지침",
+      "sourceUrl": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "audience": "all"
+    },
+    {
+      "id": "sleep-routine",
+      "category": "수면",
+      "title": "어제 덜 잤는데,\n더 자면 좋을까?",
+      "summary": "전날 덜 잤어도 아침 기상 시간을 일정하게 두면 수면 리듬이 덜 흔들려요. 카페인은 잠들기 4~6시간 전부터 피하는 게 좋아요.",
+      "sourceName": "국립정신건강센터 · 대한신경정신의학회",
+      "sourceUrl": "https://www.mentalhealth.go.kr/portal/disease/diseaseDetail.do?dissId=32&srCodeNm=%EC%88%98%EB%A9%B4%EA%B3%BC+%EC%88%98%EB%A9%B4%EC%9E%A5%EC%95%A0",
+      "audience": "all"
+    },
+    {
+      "id": "fiber-meals",
+      "category": "식단",
+      "title": "주스랑 생과일,\n뭐가 다를까요?",
+      "summary": "주스보다 생과일, 흰쌀밥보다 잡곡밥을 고르면 식이섬유를 챙기기 쉬워요. 끼니마다 채소 반찬을 한두 가지 곁들여 보세요.",
+      "sourceName": "질병관리청 국가건강정보포털",
+      "sourceUrl": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6693",
+      "audience": "all"
+    },
+    {
+      "id": "glp1-storage",
+      "category": "보관",
+      "title": "냉장고에서 얼어 버린 주사,\n써도 될까?",
+      "summary": "GLP-1 계열 주사제는 빛을 피해 2~8℃ 냉장 보관하고, 얼었거나 입자·색 변화가 보이면 사용하지 마세요. 궁금한 점은 의사·약사와 상의하세요.",
+      "sourceName": "식품의약품안전처 · 정책브리핑",
+      "sourceUrl": "https://m.korea.kr/news/policyNewsView.do?newsId=148976592",
+      "audience": "injection"
+    }
+  ]
+}
