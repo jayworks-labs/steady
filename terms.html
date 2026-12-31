@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f2f8fa">
+<meta name="description" content="Steady 앱을 쓰기 전에 알아 둘 내용입니다.">
+<title>이용약관 | Steady</title>
+<style>
+  :root { --teal: #147a8f; --deep: #0e6e82; --tint: #f2f8fa; --line: #e5e8eb; --text: #191f28; --sub: #4e5968; --soft: #6b7684; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 16px; }
+  body { margin: 0; background: #fff; color: var(--text); font: 400 16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+  main, header > div, footer { width: 100%; max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  header { background: var(--tint); padding: 40px 0 32px; }
+  .brand { color: var(--deep); font-weight: 800; font-size: 17px; letter-spacing: -0.02em; }
+  h1 { margin: 12px 0 8px; font-size: 30px; line-height: 1.3; letter-spacing: -0.03em; }
+  .date { margin: 0; color: var(--sub); font-size: 14px; }
+  h2 { margin: 44px 0 10px; font-size: 20px; line-height: 1.4; letter-spacing: -0.02em; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  li::marker { color: var(--teal); }
+  a { color: var(--deep); font-weight: 600; text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
+  .key { margin: 28px 0 0; padding: 20px 22px; border-radius: 20px; background: var(--tint); }
+  .key h2 { margin: 0 0 8px; font-size: 17px; color: var(--deep); }
+  .key ul { margin: 0; }
+  .key li:last-child { margin: 0; }
+  nav { margin: 28px 0 0; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+  nav ol { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0 16px; }
+  nav a { display: block; padding: 6px 0; color: var(--sub); font-weight: 500; font-size: 15px; text-decoration: none; }
+  nav a:hover { color: var(--deep); text-decoration: underline; }
+  .table { margin: 0 0 12px; overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.6; }
+  th, td { padding: 12px 14px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
+  thead th { border-top: 0; background: var(--tint); color: var(--deep); font-size: 14px; }
+  tbody th { width: 30%; font-weight: 700; }
+  .note { color: var(--soft); font-size: 14px; }
+  footer { margin-top: 56px; padding-top: 24px; padding-bottom: 48px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
+  footer a { margin-right: 16px; }
+  @media (max-width: 560px) {
+    .stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .stack tr, .stack th, .stack td { display: block; width: 100%; }
+    .stack tbody tr { padding: 12px 14px; border-top: 1px solid var(--line); }
+    .stack tbody tr:first-child { border-top: 0; }
+    .stack tbody th, .stack tbody td { padding: 0; border: 0; }
+    .stack td + td { color: var(--soft); font-size: 14px; }
+  }
+  @media print { nav { display: none; } header, .key { background: #fff; } }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="brand">Steady</div>
+      <h1>이용약관</h1>
+      <p class="date">시행일 2027년 1월 15일</p>
+    </div>
+  </header>
+  <main>
+    <div class="key">
+      <h2>꼭 알아 두세요</h2>
+      <ul>
+        <li>Steady는 기록을 돕는 앱이에요. <strong>진단이나 처방을 하지 않고, 의료진을 대신하지 않아요.</strong></li>
+        <li>기록은 이용자의 폰에만 있어요. 잃어버린 기록은 운영자가 되살릴 수 없으니 백업해 주세요.</li>
+        <li>기록은 무료예요. Steady Plus는 한 번만 결제하고, 구독료가 없어요.</li>
+      </ul>
+    </div>
+    <nav aria-label="목차">
+      <ol>
+        <li><a href="#purpose">1. 약관의 목적</a></li>
+        <li><a href="#service">2. 앱이 하는 일</a></li>
+        <li><a href="#medical">3. 의료 서비스가 아니에요</a></li>
+        <li><a href="#data">4. 기록과 백업</a></li>
+        <li><a href="#plus">5. 무료 기능과 Steady Plus</a></li>
+        <li><a href="#refund">6. 결제와 환불</a></li>
+        <li><a href="#rules">7. 지켜 주세요</a></li>
+        <li><a href="#change-service">8. 앱이 바뀌거나 끝날 때</a></li>
+        <li><a href="#liability">9. 책임의 범위</a></li>
+        <li><a href="#apple">10. Apple에 관한 안내</a></li>
+        <li><a href="#law">11. 약관 변경과 분쟁 해결</a></li>
+        <li><a href="#contact">12. 문의</a></li>
+      </ol>
+    </nav>
+
+    <section id="purpose">
+      <h2>1. 약관의 목적</h2>
+      <p>이 약관은 JayWorks(이하 ‘운영자’)가 제공하는 Steady 앱(이하 ‘앱’)을 쓸 때 운영자와 이용자의 권리와 책임을 정해요. 앱을 설치해 쓰면 이 약관에 동의한 것으로 봐요. 동의하지 않으면 앱을 쓰지 않으면 돼요.</p>
+    </section>
+
+    <section id="service">
+      <h2>2. 앱이 하는 일</h2>
+      <ul>
+        <li>식단, 물, 걸음, 운동, 체중, 주사, 월경, 사진을 폰에 기록하고 보여 줘요.</li>
+        <li>적은 정보로 하루 목표, 다음 주사 날짜, 월경 예정일을 계산해요.</li>
+        <li>폰에서 알림을 보내고, 백업 파일을 만들고 불러와요.</li>
+      </ul>
+      <p>회원가입은 없어요. 만 18세 이상 성인이 쓰도록 만들었어요.</p>
+    </section>
+
+    <section id="medical">
+      <h2>3. 의료 서비스가 아니에요</h2>
+      <ul>
+        <li>앱은 의료기기가 아니며 질병을 진단, 치료, 예방하지 않아요.</li>
+        <li>하루 목표, 건강 체중, 태운 칼로리, 음식 정보는 공개된 자료로 어림한 <strong>참고 값</strong>이에요. 사람마다 실제와 달라요.</li>
+        <li>약, 용량, 맞는 날과 부위는 반드시 의료진의 안내와 약 설명서를 따라 주세요. 앱의 표시를 보고 약을 시작하거나 바꾸거나 멈추지 마세요.</li>
+        <li>월경 예정일은 피임이나 임신 확인에 쓸 수 없어요.</li>
+        <li>알림은 폰 상태에 따라 늦거나 오지 않을 수 있어요. 중요한 일정은 다른 방법으로도 챙겨 주세요.</li>
+        <li><strong>몸이 많이 불편하면 기다리지 말고 바로 병원에 가거나 119에 연락하세요.</strong></li>
+      </ul>
+    </section>
+
+    <section id="data">
+      <h2>4. 기록과 백업</h2>
+      <ul>
+        <li>기록은 이용자의 것이에요. 운영자는 기록을 받지 않아요.</li>
+        <li>앱을 지우거나 폰을 바꾸거나 폰이 고장 나면 기록이 사라질 수 있어요. 기록은 iCloud 같은 자동 백업에 들어가지 않아요.</li>
+        <li>설정의 ‘백업 파일 만들기’로 직접 백업해 주세요. 파일은 암호로 잠기지 않으니 안전한 곳에 보관해 주세요.</li>
+        <li>운영자에게는 사본이 없어 사라진 기록을 되살려 드릴 수 없어요.</li>
+      </ul>
+      <p>자세한 내용은 <a href="privacy.html">개인정보 처리방침</a>에 있어요.</p>
+    </section>
+
+    <section id="plus">
+      <h2>5. 무료 기능과 Steady Plus</h2>
+      <div class="table"><table>
+        <thead><tr><th scope="col">무료</th><th scope="col">Steady Plus</th></tr></thead>
+        <tbody>
+          <tr><td>모든 기록 (횟수 제한 없음)</td><td>무료 기능 모두</td></tr>
+          <tr><td>최근 7일 · 30일 통계</td><td>전체 기간 통계, 용량별 · 월경 시기별 체중 비교</td></tr>
+          <tr><td>최근 30일 눈바디 사진 보기</td><td>모든 날짜의 눈바디 사진 보기</td></tr>
+          <tr><td>전후 비교 카드 (Steady 문구 있음)</td><td>전후 비교 카드 (문구 없음)</td></tr>
+        </tbody>
+      </table></div>
+      <ul>
+        <li><strong>가격:</strong> 4,400원, 한 번만 결제해요. 자동으로 다시 결제되지 않아요. 나중에 가격이 바뀔 수 있고, 살 때 화면에 나온 가격이 적용돼요. 이미 산 분에게 더 받지 않아요.</li>
+        <li><strong>평생 소장:</strong> 앱이 제공되는 동안 기간 제한 없이 쓸 수 있다는 뜻이에요.</li>
+        <li><strong>폰을 바꿨을 때:</strong> 살 때 쓴 Apple 계정으로 로그인하고 ‘이전 구매 복원하기’를 누르세요. 구매만 복원되고, 기록은 백업 파일로 옮겨야 해요.</li>
+        <li>30일이 지난 사진은 Plus가 없어도 지우지 않아요. 보는 기능만 잠겨요.</li>
+      </ul>
+    </section>
+
+    <section id="refund">
+      <h2>6. 결제와 환불</h2>
+      <p>결제와 환불은 Apple이 처리해요. <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>에서 살 때 쓴 Apple 계정으로 로그인해 요청해 주세요.</p>
+      <ul>
+        <li>이용자는 전자상거래법에 따라 산 날부터 7일 안에 구매를 취소할 수 있어요. 디지털 콘텐츠는 이미 쓰기 시작했다면 법에 따라 제한될 수 있어요.</li>
+        <li>앱이 설명과 다르거나 약속한 대로 되지 않으면, 받은 날부터 3개월 안, 그 사실을 안 날부터 30일 안에 취소할 수 있어요.</li>
+        <li>어려운 점이 있으면 <a href="mailto:jayworks.labs@gmail.com">jayworks.labs@gmail.com</a>으로 알려 주세요. 해결을 도와드릴게요.</li>
+      </ul>
+      <p>이 약관은 법이 이용자에게 보장한 권리를 줄이지 않아요.</p>
+    </section>
+
+    <section id="rules">
+      <h2>7. 지켜 주세요</h2>
+      <ul>
+        <li>앱을 베끼거나 고쳐서 팔거나, 결제 기능을 피해 가지 마세요.</li>
+        <li>다른 사람의 사진이나 건강 정보를 허락 없이 저장하지 마세요.</li>
+        <li>법을 어기는 일에 앱을 쓰지 마세요.</li>
+      </ul>
+      <p>앱의 이름, 디자인, 코드의 권리는 운영자나 원래 권리자에게 있어요. 이용자는 자신의 Apple 기기에서 개인적으로 앱을 쓸 수 있어요.</p>
+    </section>
+
+    <section id="change-service">
+      <h2>8. 앱이 바뀌거나 끝날 때</h2>
+      <p>기능은 더해지거나 바뀔 수 있어요. 앱 제공을 끝내게 되면 적어도 30일 전에 앱이나 이 페이지에 알리고, 그동안 백업 파일을 만들 수 있게 할게요. Plus를 산 분의 환불은 관련 법에 따라 처리해요.</p>
+    </section>
+
+    <section id="liability">
+      <h2>9. 책임의 범위</h2>
+      <ul>
+        <li>운영자는 앱이 잘 작동하도록 노력하지만, 오류가 전혀 없다고 약속하지는 못해요.</li>
+        <li>천재지변, 폰 고장, 이용자의 실수처럼 운영자의 잘못이 아닌 일로 생긴 손해는 책임지지 않아요.</li>
+        <li>운영자의 고의나 과실로 손해가 생기면 관련 법에 따라 책임져요.</li>
+      </ul>
+    </section>
+
+    <section id="apple">
+      <h2>10. Apple에 관한 안내</h2>
+      <p>App Store에서 받은 앱에는 아래 내용도 적용돼요.</p>
+      <ul>
+        <li>이 약관은 이용자와 운영자 사이의 약속이고, Apple은 당사자가 아니에요. 앱의 내용과 지원, 불만 처리는 운영자가 맡아요.</li>
+        <li>앱이 보증한 대로 되지 않으면 Apple에 알려 산 금액을 돌려받을 수 있어요. 법이 허용하는 한, Apple은 그 밖의 보증 책임을 지지 않아요.</li>
+        <li>제품 책임, 법규 준수, 소비자 보호, 개인정보, 지식재산권에 관한 문제는 Apple이 아니라 운영자가 책임져요.</li>
+        <li>이용자는 미국 정부의 수출 금지 국가에 있지 않고, 거래 금지 명단에도 올라 있지 않아야 해요.</li>
+        <li>통신사 약관처럼 앱을 쓸 때 적용되는 다른 약속도 지켜야 해요.</li>
+        <li>Apple과 그 자회사는 이 약관의 제3자 수익자로서 이용자에게 약관을 지키도록 요구할 수 있어요.</li>
+      </ul>
+    </section>
+
+    <section id="law">
+      <h2>11. 약관 변경과 분쟁 해결</h2>
+      <p>약관이 바뀌면 시행 7일 전까지, 이용자에게 불리한 변경은 30일 전까지 이 페이지에 알려 드려요. 이미 산 Plus의 내용을 이용자에게 불리하게 바꾸지 않아요.</p>
+      <p>이 약관은 대한민국 법을 따르고, 다툼이 생기면 관련 법이 정한 법원에서 해결해요. 한국소비자원(국번 없이 1372)에서도 상담받을 수 있어요.</p>
+    </section>
+
+    <section id="contact">
+      <h2>12. 문의</h2>
+      <ul>
+        <li><strong>운영자:</strong> JayWorks</li>
+        <li><strong>이메일:</strong> <a href="mailto:jayworks.labs@gmail.com">jayworks.labs@gmail.com</a></li>
+      </ul>
+      <p>앱 사용 허락에는 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 표준 이용약관(Standard EULA)</a>이 함께 적용돼요.</p>
+    </section>
+
+  </main>
+  <footer>
+    <p><a href="privacy.html">개인정보 처리방침</a></p>
+    <p>Steady · JayWorks</p>
+  </footer>
+</body>
+</html>
