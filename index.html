@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f2f8fa">
+<meta name="description" content="Serebit은 식단, 운동, 체중, 투약, 월경을 폰에 기록하는 앱입니다.">
+<title>Serebit</title>
+<style>
+  :root { --teal: #147a8f; --deep: #0e6e82; --tint: #f2f8fa; --line: #e5e8eb; --text: #191f28; --sub: #4e5968; --soft: #6b7684; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 16px; }
+  body { margin: 0; background: #fff; color: var(--text); font: 400 16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+  main, header > div, footer { width: 100%; max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  header { background: var(--tint); padding: 40px 0 32px; }
+  .brand { color: var(--deep); font-weight: 800; font-size: 17px; letter-spacing: -0.02em; }
+  h1 { margin: 12px 0 8px; font-size: 30px; line-height: 1.3; letter-spacing: -0.03em; }
+  .date { margin: 0; color: var(--sub); font-size: 14px; }
+  h2 { margin: 44px 0 10px; font-size: 20px; line-height: 1.4; letter-spacing: -0.02em; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  li::marker { color: var(--teal); }
+  a { color: var(--deep); font-weight: 600; text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
+  .key { margin: 28px 0 0; padding: 20px 22px; border-radius: 20px; background: var(--tint); }
+  .key h2 { margin: 0 0 8px; font-size: 17px; color: var(--deep); }
+  .key ul { margin: 0; }
+  .key li:last-child { margin: 0; }
+  nav { margin: 28px 0 0; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+  nav ol { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0 16px; }
+  nav a { display: block; padding: 6px 0; color: var(--sub); font-weight: 500; font-size: 15px; text-decoration: none; }
+  nav a:hover { color: var(--deep); text-decoration: underline; }
+  footer { margin-top: 56px; padding-top: 24px; padding-bottom: 48px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
+  footer a { margin-right: 16px; }
+  @media print { nav { display: none; } header, .key { background: #fff; } }
+  .links { margin: 28px 0 0; padding: 0; list-style: none; }
+  .links li { margin: 0 0 12px; }
+  .links a { display: block; padding: 18px 22px; border: 1px solid var(--line); border-radius: 20px; text-decoration: none; }
+  .links a:hover { border-color: var(--teal); }
+  .links span { display: block; color: var(--sub); font-weight: 400; font-size: 14px; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="brand">JayWorks</div>
+      <h1>Serebit</h1>
+      <p class="date">식단, 운동, 체중, 투약, 월경 기록 앱</p>
+    </div>
+  </header>
+  <main>
+    <div class="key">
+      <h2>Serebit은</h2>
+      <ul>
+        <li>식단, 물, 걸음, 운동, 체중, 투약, 월경, 사진을 폰에 기록하는 앱이에요.</li>
+        <li>회원가입이 없고, 적은 기록은 이용자의 폰에만 저장돼요.</li>
+        <li>진단이나 처방을 하지 않고, 의료진을 대신하지 않아요. 응급 상황에는 119(미국은 911)에 연락하세요.</li>
+      </ul>
+    </div>
+    <ul class="links">
+      <li><a href="support.html">고객 지원<span>문의 메일과 자주 묻는 질문</span></a></li>
+      <li><a href="privacy.html">개인정보 처리방침<span>어떤 정보를 어디에 저장하는지</span></a></li>
+      <li><a href="terms.html">이용약관<span>앱을 쓸 때 알아 둘 내용</span></a></li>
+    </ul>
+    <p>문의: <a href="mailto:jayworks.labs@gmail.com">jayworks.labs@gmail.com</a></p>
+
+  </main>
+  <footer>
+    <p><a href="support.html">고객 지원</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보 처리방침</a></p>
+    <p>Serebit · JayWorks</p>
+  </footer>
+</body>
+</html>
