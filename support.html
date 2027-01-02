@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f2f8fa">
+<meta name="description" content="Serebit 앱의 문의 메일과 자주 묻는 질문을 안내합니다.">
+<title>고객 지원 | Serebit</title>
+<style>
+  :root { --teal: #147a8f; --deep: #0e6e82; --tint: #f2f8fa; --line: #e5e8eb; --text: #191f28; --sub: #4e5968; --soft: #6b7684; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 16px; }
+  body { margin: 0; background: #fff; color: var(--text); font: 400 16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+  main, header > div, footer { width: 100%; max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  header { background: var(--tint); padding: 40px 0 32px; }
+  .brand { color: var(--deep); font-weight: 800; font-size: 17px; letter-spacing: -0.02em; }
+  h1 { margin: 12px 0 8px; font-size: 30px; line-height: 1.3; letter-spacing: -0.03em; }
+  .date { margin: 0; color: var(--sub); font-size: 14px; }
+  h2 { margin: 44px 0 10px; font-size: 20px; line-height: 1.4; letter-spacing: -0.02em; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  li::marker { color: var(--teal); }
+  a { color: var(--deep); font-weight: 600; text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
+  .key { margin: 28px 0 0; padding: 20px 22px; border-radius: 20px; background: var(--tint); }
+  .key h2 { margin: 0 0 8px; font-size: 17px; color: var(--deep); }
+  .key ul { margin: 0; }
+  .key li:last-child { margin: 0; }
+  nav { margin: 28px 0 0; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+  nav ol { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0 16px; }
+  nav a { display: block; padding: 6px 0; color: var(--sub); font-weight: 500; font-size: 15px; text-decoration: none; }
+  nav a:hover { color: var(--deep); text-decoration: underline; }
+  footer { margin-top: 56px; padding-top: 24px; padding-bottom: 48px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
+  footer a { margin-right: 16px; }
+  @media print { nav { display: none; } header, .key { background: #fff; } }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="brand">Serebit</div>
+      <h1>고객 지원</h1>
+      <p class="date">문의 방법과 자주 묻는 질문</p>
+    </div>
+  </header>
+  <main>
+    <div class="key" id="emergency">
+      <h2>응급 상황이라면</h2>
+      <ul>
+        <li><strong>앱과 문의 메일은 응급 상황에 쓸 수 없어요.</strong></li>
+        <li>숨쉬기 어렵거나 의식이 흐려지거나 통증이 심한 것처럼 증상이 심하면, 기다리지 말고 바로 의료기관에 가거나 한국은 <a href="tel:119">119</a>, 미국은 <a href="tel:911">911</a>에 연락하세요.</li>
+      </ul>
+    </div>
+    <nav aria-label="목차">
+      <ol>
+        <li><a href="#contact">1. 문의하기</a></li>
+        <li><a href="#backup">2. 백업하고 새 폰으로 옮기기</a></li>
+        <li><a href="#lost">3. 사라진 기록을 되살릴 수 있나요?</a></li>
+        <li><a href="#delete">4. 기록 지우기</a></li>
+        <li><a href="#reminder">5. 알림이 오지 않아요</a></li>
+        <li><a href="#steps">6. 걸음이 채워지지 않아요</a></li>
+        <li><a href="#next">7. 다음 투약 날짜와 월경 예정일</a></li>
+        <li><a href="#free">8. 돈을 내야 하나요?</a></li>
+      </ol>
+    </nav>
+
+    <section id="contact">
+      <h2>1. 문의하기</h2>
+      <p>궁금한 점이나 고장은 <a href="mailto:jayworks.labs@gmail.com">jayworks.labs@gmail.com</a>으로 보내 주세요.</p>
+      <ul>
+        <li>아이폰 기종, iOS 버전, 앱 버전과 어떤 화면에서 생긴 일인지 함께 적어 주시면 빨리 확인할 수 있어요.</li>
+        <li><strong>건강 기록, 사진, 처방전, 백업 파일은 메일에 첨부하지 마세요.</strong> 화면을 찍어 보낼 때는 기록이 보이지 않게 가려 주세요.</li>
+        <li>약, 용량, 증상에 관한 의료 상담은 해 드릴 수 없어요. 의료진에게 물어봐 주세요.</li>
+      </ul>
+    </section>
+
+    <section id="backup">
+      <h2>2. 백업하고 새 폰으로 옮기기</h2>
+      <p>기록은 폰에만 있고 iCloud 같은 자동 백업에 들어가지 않아요. 폰을 바꾸거나 앱을 지우기 전에 꼭 백업해 주세요.</p>
+      <ul>
+        <li><strong>백업:</strong> 설정의 ‘백업하기’를 누르고, 다음 창에서 ‘파일에 저장’을 골라 주세요. 사진을 함께 담을지 고를 수 있어요.</li>
+        <li><strong>되살리기:</strong> 새 폰에 백업 파일을 옮긴 뒤, 설정의 ‘기존 백업 파일 불러오기’에서 그 파일을 골라 주세요. 그 폰에 있던 기록은 백업 내용으로 바뀌어요.</li>
+        <li>백업 파일은 암호로 잠기지 않아요. 나만 볼 수 있는 곳에 보관해 주세요.</li>
+      </ul>
+    </section>
+
+    <section id="lost">
+      <h2>3. 사라진 기록을 되살릴 수 있나요?</h2>
+      <p>만들어 둔 백업 파일이 있으면 그때의 기록으로 되살릴 수 있어요. 백업 파일이 없으면 운영자에게도 사본이 없어 되살려 드릴 수 없어요.</p>
+    </section>
+
+    <section id="delete">
+      <h2>4. 기록 지우기</h2>
+      <ul>
+        <li><strong>체중, 식단, 물, 걸음, 운동:</strong> 기록 탭에서 날짜를 고르고 오른쪽 위의 합계를 누르세요. 기록 옆의 × 버튼과 ‘지우기’를 차례로 누르면 지워져요.</li>
+        <li><strong>투약:</strong> 투약 탭에서 기록 옆의 × 버튼을 누르세요.</li>
+        <li><strong>모두:</strong> 설정의 ‘앱 초기화’를 누르세요. 기록과 앱에 저장한 사진이 영구 삭제되고 되돌릴 수 없어요.</li>
+      </ul>
+    </section>
+
+    <section id="reminder">
+      <h2>5. 알림이 오지 않아요</h2>
+      <ul>
+        <li>설정의 ‘알림 받기’에서 받고 싶은 알림이 켜져 있는지, 시간이 맞는지 확인해 주세요.</li>
+        <li>폰 알림이 꺼져 있으면 아이폰의 설정에서 Serebit의 알림을 허용해 주세요.</li>
+        <li>30일 동안 앱을 열지 않으면 알림이 멈춰요. 앱을 한 번 열면 다시 예약돼요.</li>
+        <li>알림은 폰 상태에 따라 늦거나 오지 않을 수 있어요. 중요한 일정은 다른 방법으로도 챙겨 주세요.</li>
+      </ul>
+    </section>
+
+    <section id="steps">
+      <h2>6. 걸음이 채워지지 않아요</h2>
+      <ul>
+        <li>기록 탭의 ‘걸음’에서 ‘폰에서 걸음 가져오기’를 누르세요. 최근 7일의 걸음을 가져와요.</li>
+        <li>읽을 수 없다고 나오면 아이폰의 설정에서 Serebit의 ‘동작 및 피트니스’를 허용해 주세요.</li>
+        <li>직접 적은 숫자가 더 크면 그대로 둬요. 폰이 센 숫자로 바꾸려면 그날 걸음 기록을 지우고 다시 가져오세요.</li>
+      </ul>
+    </section>
+
+    <section id="next">
+      <h2>7. 다음 투약 날짜와 월경 예정일</h2>
+      <p>적어 둔 기록으로 계산한 참고 정보예요. 처방이나 의료진의 안내와 다르면 그 안내를 따라 주세요. 월경 예정일은 피임이나 임신 확인에 쓸 수 없어요.</p>
+    </section>
+
+    <section id="free">
+      <h2>8. 돈을 내야 하나요?</h2>
+      <p>지금 버전은 모두 무료이고, 앱 안에서 돈을 내는 기능이 없어요. 회원가입도 없어요.</p>
+    </section>
+
+  </main>
+  <footer>
+    <p><a href="index.html">처음으로</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보 처리방침</a></p>
+    <p>Serebit · JayWorks</p>
+  </footer>
+</body>
+</html>
